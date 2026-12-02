@@ -102,6 +102,7 @@ Hello! I'm **Truong Vinh Phuc**, a Software Engineering student at HUTECH Univer
 
 ## CONNECT WITH ME
 
+
 <div align="center">
 
 <a href="https://github.com/vinhphuctruong">
@@ -112,7 +113,7 @@ Hello! I'm **Truong Vinh Phuc**, a Software Engineering student at HUTECH Univer
 <img src="https://img.shields.io/badge/LinkedIn-E8A0BF?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="mailto:truongvinhphuc99@gmail.com">
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=truongvinhphuc99%40gmail.com" target="_blank">
 <img src="https://img.shields.io/badge/Gmail-CDB4DB?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
